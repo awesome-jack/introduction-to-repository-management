@@ -1,0 +1,17 @@
+# Lines starting with '#' are comments.
+# Each line is a file pattern followed by one or more owners.
+
+# These owners will be the default owners for everything in the repo.
+# Unless a later match takes precedence, the global owners will be requested for
+# review when someone opens a pull request.
+# *       @awesome-jack
+
+# Order is important; the last matching pattern takes the most precedence.
+
+# Own the student and activity routes and database logic
+/src/app.py           @awesome-jack
+/src/backend/database.py      @awesome-jack
+/src/backend/routers/auth.py  @awesome-jack
+
+# Own the static folder
+/src/static/  @awesome-jack
